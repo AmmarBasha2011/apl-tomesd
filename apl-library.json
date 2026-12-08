@@ -1,0 +1,20 @@
+{
+  "name": "tomesd",
+  "package": "tomesd",
+  "version": "1.0.0",
+  "title": "مكتبة tomesd — مكتبة tomesd للغة APL للغة APL",
+  "description": "مكتبة tomesd للغة APL. كلمات عربية للغة APL تلف حزمة tomesd.",
+  "entry": "tomesd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tomesd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tomesd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tomesd"
+}
