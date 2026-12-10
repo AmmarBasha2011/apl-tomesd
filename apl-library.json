@@ -3,7 +3,7 @@
  "package": "tomesd",
  "version": "1.0.0",
  "title": "مكتبة tomesd للغة APL",
- "description": "مكتبة tomesd للغة APL. كلمات عربية للغة APL تلف حزمة tomesd.",
+ "description": "دمج الرموز لتسريع Stable Diffusion بأسماء عربية: الترقيع والدمج.",
  "entry": "tomesd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
